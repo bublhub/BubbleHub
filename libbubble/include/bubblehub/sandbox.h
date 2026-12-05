@@ -22,4 +22,6 @@ typedef struct {
     int access_broker_fd;
 } bubblehub_sandbox_config;
 
+void bubblehub_sandbox_config_init(bubblehub_sandbox_config *cfg);
+int bubblehub_sandbox_parse_args(int argc, char **argv, bubblehub_sandbox_config *cfg);
 int bubblehub_sandbox_run(const bubblehub_sandbox_config *cfg);

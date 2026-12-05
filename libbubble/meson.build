@@ -13,6 +13,7 @@ libbubble_sources = [
   'landlock.c',
   'log.c',
   'overfs.c',
+  'sandbox_args.c',
   'scheduler.c',
   'sandbox.c',
 ]
