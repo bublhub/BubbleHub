@@ -15,6 +15,7 @@ test_programs = [
   'landlock',
   'scheduler',
   'sandbox',
+  'sandbox_args',
 ]
 
 foreach name : test_programs

@@ -1,0 +1,1 @@
+{"agent_id":"agt-fuzz","policies":[{"kind":"http","subject":"*.example.org","method":"*","path":"*","policy":"always"},{"kind":"http","subject":"api.example.org","method":"POST","path":"/rpc","policy":"never"}],"pending":[{"id":"req-1","kind":"http","subject":"pending.example","method":"POST","path":"/two","created_at":123}]}
