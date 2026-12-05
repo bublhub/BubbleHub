@@ -1,0 +1,5 @@
+--no-http-proxy
+--
+/bin/sh
+-c
+true

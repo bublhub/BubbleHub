@@ -24,6 +24,20 @@ jobs:
       - name: Run linters (pre-commit)
         run: pre-commit run --all-files
 
+  fuzz-smoke:
+    runs-on: ubuntu-22.04
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install clang and libFuzzer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang llvm libfuzzer-14-dev
+
+      - name: Build and run fuzz harness smoke tests
+        run: make -C fuzzing test
+
   unit-tests:
     runs-on: ubuntu-22.04
     needs: lint

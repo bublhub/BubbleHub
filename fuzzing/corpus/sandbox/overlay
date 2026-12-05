@@ -1,0 +1,8 @@
+--rootfs-dir
+/rootfs
+--overlay-upper-dir
+/upper
+--overlay-work-dir
+/work
+--
+/bin/true

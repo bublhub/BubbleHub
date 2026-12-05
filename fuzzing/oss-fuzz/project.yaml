@@ -1,0 +1,12 @@
+homepage: "https://bubblehub.ai"
+language: c
+primary_contact: "d.s.bransky@gmail.com"
+main_repo: "https://github.com/bublhub/BubbleHub.git"
+fuzzing_engines:
+  - libfuzzer
+  - afl
+sanitizers:
+  - address
+  - undefined
+architectures:
+  - x86_64

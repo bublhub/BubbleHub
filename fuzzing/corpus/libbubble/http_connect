@@ -1,0 +1,3 @@
+CONNECT mcp.example.test:443 HTTP/1.1
+Host: mcp.example.test:443
+
